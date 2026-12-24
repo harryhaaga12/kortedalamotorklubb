@@ -13,6 +13,13 @@ Statisk webbplats för [Kortedala Motorklubb](https://kortedalamotorklubb.com) (
 - `assets/js/main.js` – liten interaktivitet (meny, årtal)
 - `assets/images/` – logotyp och bilder
 - `assets/docs/` – dokument (t.ex. stadgar)
+- `PLAN.md` – kort plan/omfattning för repot
+
+## Relaterat
+
+- Huvudsajt (detta repo): Kortedala Motorklubb
+- Endurosektionen (separat repo): https://harryhaaga12.github.io/kmkenduro/
+- Annandagsenduron har separat tävlingssida/projekt (`kmk2027`)
 
 ## Förhandsvisa lokalt
 
