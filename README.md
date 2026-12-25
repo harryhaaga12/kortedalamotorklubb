@@ -19,7 +19,7 @@ Statisk webbplats för [Kortedala Motorklubb](https://kortedalamotorklubb.com) (
 
 - Huvudsajt (detta repo): Kortedala Motorklubb
 - Endurosektionen (separat repo): https://harryhaaga12.github.io/kmkenduro/
-- Annandagsenduron har separat tävlingssida/projekt (`kmk2027`)
+- Annandagsenduron har separat tävlingssida/projekt (`kmk_annandagsenduron_2026`)
 
 ## Förhandsvisa lokalt
 

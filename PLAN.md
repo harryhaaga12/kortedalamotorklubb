@@ -10,7 +10,7 @@ Detta repo gäller **klubbens huvudsajt** (`kortedalamotorklubb`).
 
 - Ingår: startsida med klubbinfo, sektioner, medlemskap, kontakt och länkar.
 - Ingår inte: endurosektionens egen tränings-/kalendersida. Den finns i separat repo (`kmkenduro`) och publiceras på `https://harryhaaga12.github.io/kmkenduro/`.
-- Ingår inte: tävlingssajten för Annandagsenduron (`kmk2027`-repo/projekt).
+- Ingår inte: tävlingssajten för Annandagsenduron (`kmk_annandagsenduron_2026`-repo/projekt).
 
 ## 3. Nuläge (2026)
 - Sajt: statisk en-sidesstruktur i `index.html` med ankare (`#om-klubben`, `#sektioner`, `#medlemskap`, `#kontakt`).
